@@ -1,6 +1,6 @@
 cask "reader" do
-  version "0.1.3681"
-  sha256 "d14af5564717a921432462dd4e0fceb46e379747534e964486be2b3da81ba5eb"
+  version "0.1.3684"
+  sha256 "4e885c4bc3dbbbc6a5130c86ccf1c36c67b58d8e32523bac02baef4a60cc8ce5"
 
   url "https://github.com/readwiseio/reader-desktop-releases/releases/download/reader-desktop-v#{version}/Reader_#{version}_universal.dmg"
   name "Readwise Reader"
